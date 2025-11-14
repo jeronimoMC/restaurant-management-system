@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Restaurante - Cocina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👨‍🍳 Vista de Cocina</h1>
+            <nav>
+                <a href="index.html">Cliente</a>
+                <a href="cocina.html" class="active">Cocina</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="orders-section">
+                <h2>Órdenes Pendientes</h2>
+                <div id="pendingOrders" class="orders-grid">
+                    <!-- Las órdenes pendientes se cargarán aquí -->
+                </div>
+            </section>
+
+            <section class="ready-section">
+                <h2>Órdenes Listas</h2>
+                <div id="readyOrders" class="orders-grid">
+                    <!-- Las órdenes listas se cargarán aquí -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="cocina.js"></script>
+</body>
+</html>
+

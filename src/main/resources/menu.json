@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "nombre": "Hamburguesa Clásica",
+    "descripcion": "Hamburguesa con carne, lechuga, tomate y queso",
+    "precio": 15.99,
+    "tipo": "PLATO"
+  },
+  {
+    "id": "2",
+    "nombre": "Pizza Margarita",
+    "descripcion": "Pizza con tomate, mozzarella y albahaca",
+    "precio": 18.99,
+    "tipo": "PLATO"
+  },
+  {
+    "id": "3",
+    "nombre": "Pasta Carbonara",
+    "descripcion": "Pasta con salsa carbonara",
+    "precio": 16.99,
+    "tipo": "PLATO"
+  },
+  {
+    "id": "4",
+    "nombre": "Coca Cola",
+    "descripcion": "Refresco de cola",
+    "precio": 3.99,
+    "tipo": "BEBIDA"
+  },
+  {
+    "id": "5",
+    "nombre": "Agua",
+    "descripcion": "Agua embotellada",
+    "precio": 2.99,
+    "tipo": "BEBIDA"
+  },
+  {
+    "id": "6",
+    "nombre": "Tiramisú",
+    "descripcion": "Postre italiano",
+    "precio": 8.99,
+    "tipo": "POSTRE"
+  },
+  {
+    "id": "7",
+    "nombre": "Helado",
+    "descripcion": "Helado de vainilla",
+    "precio": 6.99,
+    "tipo": "POSTRE"
+  }
+]
+

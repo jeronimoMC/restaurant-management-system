@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Restaurante - Cliente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Menú del Restaurante</h1>
+            <div class="user-info">
+                <span>Cliente: <strong id="clienteId">Cliente-001</strong></span>
+            </div>
+        </header>
+
+        <main>
+            <section class="menu-section">
+                <h2>Menú Disponible</h2>
+                <div id="menuContainer" class="menu-grid">
+                    <!-- Los items del menú se cargarán aquí -->
+                </div>
+            </section>
+
+            <section class="order-section">
+                <h2>Mi Pedido</h2>
+                <div id="orderContainer" class="order-container">
+                    <p class="empty-order">No hay items en tu pedido</p>
+                </div>
+                <div class="order-actions">
+                    <div class="extras-section">
+                        <h3>Extras disponibles:</h3>
+                        <label><input type="checkbox" id="extraQueso" value="QUESO"> Queso (+$2.00)</label>
+                        <label><input type="checkbox" id="extraTocino" value="TOCINO"> Tocino (+$3.00)</label>
+                    </div>
+                    <div class="observaciones-section">
+                        <h3>Observaciones especiales:</h3>
+                        <textarea id="observaciones" placeholder="Ej: Sin cebolla, alergia a mariscos, sin picante, etc." rows="3"></textarea>
+                        <small>Indica cualquier restricción dietética, alergia o preferencia especial</small>
+                    </div>
+                    <div class="total-section">
+                        <strong>Total: $<span id="total">0.00</span></strong>
+                    </div>
+                    <button id="btnEnviarPedido" class="btn-primary">Enviar Pedido</button>
+                </div>
+            </section>
+
+            <section class="status-section">
+                <h2>Estado de mi Pedido</h2>
+                <div id="orderStatus" class="status-container">
+                    <p>No hay pedidos activos</p>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Notificación cuando el pedido esté listo -->
+        <div id="notification" class="notification hidden">
+            <div class="notification-content">
+                <span class="notification-icon">🔔</span>
+                <div class="notification-text">
+                    <strong>¡Tu pedido está listo!</strong>
+                    <p>Tu orden ha sido preparada y está lista para ser entregada.</p>
+                </div>
+                <button class="notification-close" onclick="cerrarNotificacion()">×</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="cliente.js"></script>
+</body>
+</html>
+

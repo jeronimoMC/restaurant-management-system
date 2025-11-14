@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Restaurante - Administración</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚙️ Panel de Administración</h1>
+            <nav>
+                <a href="index.html">Cliente</a>
+                <a href="cocina.html">Cocina</a>
+                <a href="admin.html" class="active">Admin</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="admin-tabs">
+                <button class="tab-btn active" onclick="showTab('historial')">Historial de Órdenes</button>
+                <button class="tab-btn" onclick="showTab('menu')">Gestión de Menú</button>
+            </div>
+
+            <section id="historialTab" class="tab-content active">
+                <h2>Historial de Órdenes Servidas</h2>
+                <div id="historialContainer" class="historial-container">
+                    <!-- El historial se cargará aquí -->
+                </div>
+            </section>
+
+            <section id="menuTab" class="tab-content">
+                <h2>Gestión de Menú</h2>
+                <div class="menu-management">
+                    <div class="add-item-form">
+                        <h3>Agregar Nuevo Item</h3>
+                        <input type="text" id="itemNombre" placeholder="Nombre del item">
+                        <input type="text" id="itemDescripcion" placeholder="Descripción">
+                        <input type="number" id="itemPrecio" placeholder="Precio" step="0.01">
+                        <select id="itemTipo">
+                            <option value="PLATO">Plato</option>
+                            <option value="BEBIDA">Bebida</option>
+                            <option value="POSTRE">Postre</option>
+                        </select>
+                        <button onclick="agregarItem()" class="btn-primary">Agregar Item</button>
+                    </div>
+                    <div id="menuItemsList" class="menu-items-list">
+                        <!-- Los items del menú se mostrarán aquí -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+
